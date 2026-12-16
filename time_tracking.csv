@@ -1,0 +1,33 @@
+member,activity,hours,week,project
+Bohdan,Development,6.5,W01,Auth Service
+Arsen,Code Review,2.0,W01,Auth Service
+Olena,Testing,4.5,W01,Billing API
+Dmytro,Deployment,1.5,W01,Cloud Deploy
+Bohdan,Bugfixing,3.0,W01,Billing API
+Arsen,Development,8.0,W01,Mobile App
+Olena,Documentation,2.5,W01,Auth Service
+Iryna,Testing,5.0,W01,Mobile App
+Bohdan,Development,7.0,W02,Auth Service
+Dmytro,Code Review,1.5,W02,Billing API
+Arsen,Development,6.0,W02,Mobile App
+Olena,Testing,4.0,W02,Billing API
+Bohdan,Documentation,2.0,W02,Cloud Deploy
+Iryna,Bugfixing,3.5,W02,Mobile App
+Arsen,Deployment,1.0,W02,Cloud Deploy
+Dmytro,Development,7.5,W02,Auth Service
+Bohdan,Code Review,2.5,W03,Mobile App
+Olena,Testing,5.5,W03,Billing API
+Arsen,Development,8.0,W03,Auth Service
+Dmytro,Bugfixing,4.0,W03,Mobile App
+Bohdan,Development,6.0,W03,Billing API
+Iryna,Documentation,3.0,W03,Cloud Deploy
+Arsen,Code Review,2.0,W03,Auth Service
+Olena,Testing,4.5,W03,Billing API
+Dmytro,Deployment,2.0,W04,Cloud Deploy
+Bohdan,Development,7.0,W04,Mobile App
+Arsen,Bugfixing,3.5,W04,Billing API
+Olena,Code Review,2.5,W04,Auth Service
+Iryna,Testing,5.0,W04,Mobile App
+Bohdan,Deployment,1.5,W04,Cloud Deploy
+Dmytro,Documentation,2.5,W04,Billing API
+Arsen,Development,6.5,W04,Mobile App
